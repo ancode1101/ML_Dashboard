@@ -23,10 +23,10 @@ def check_dependencies():
             missing_packages.append(package)
     
     if missing_packages:
-        print("❌ Missing required packages:")
+        print("Missing required packages:")
         for package in missing_packages:
             print(f"   - {package}")
-        print("\n💡 Install missing packages with:")
+        print("\nInstall missing packages with:")
         print("   pip install -r requirements.txt")
         return False
     
@@ -37,10 +37,10 @@ def run_dashboard():
     if not check_dependencies():
         return
     
-    print("🚀 Starting Advanced ML Dashboard...")
-    print("📊 Dashboard will open in your default browser")
-    print("🔗 URL: http://localhost:8501")
-    print("\n💡 Tips:")
+    print("Starting Advanced ML Dashboard...")
+    print("Dashboard will open in your default browser")
+    print("URL: http://localhost:8501")
+    print("\nTips:")
     print("   - Use Ctrl+C to stop the dashboard")
     print("   - Check the sidebar for dataset options")
     print("   - Try the built-in datasets first!")
@@ -53,9 +53,9 @@ def run_dashboard():
             "--server.address", "localhost"
         ])
     except KeyboardInterrupt:
-        print("\n👋 Dashboard stopped. Goodbye!")
+        print("\nDashboard stopped. Goodbye!")
     except Exception as e:
-        print(f"❌ Error running dashboard: {e}")
+        print(f"Error running dashboard: {e}")
 
 if __name__ == "__main__":
     run_dashboard()
